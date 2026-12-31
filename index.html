@@ -1,24 +1,107 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="apple-itunes-app" content="app-id=6769525005">
-<title>Ninna</title>
-<meta name="description" content="Rumore bianco, un camino acceso e respirazione guidata per addormentarsi.">
+<title>Ninna · Rumore bianco e sonno</title>
+<meta name="description" content="Un camino acceso, suoni per dormire e respirazione guidata. Per iPhone e iPad.">
+<meta name="theme-color" content="#070b1c">
+<meta property="og:title" content="Ninna · Rumore bianco e sonno">
+<meta property="og:description" content="Un camino acceso, suoni per dormire e respirazione guidata.">
+<meta property="og:image" content="https://robchdev.github.io/ninna-site/img/app-1-it.jpg">
+<meta property="og:url" content="https://robchdev.github.io/ninna-site/">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ninna.css">
+<script>
+// Italian for Italian browsers, English for the others; the header link switches
+(function () {
+  var d = document.documentElement, saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  function set(l) { d.lang = l; d.setAttribute("data-lang", l); }
+  set(saved || (/^it/i.test(navigator.language) ? "it" : "en"));
+  window.switchLanguage = function () { set(d.lang === "it" ? "en" : "it"); try { localStorage.setItem("lang", d.lang); } catch (e) {} };
+})();
+</script>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="">Ninna</a></div></header>
-<main class="wrap">
-<img class="icon" src="icon.png" alt="">
-<h1>Ninna</h1>
-<p class="soft">Rumore bianco, un camino acceso e respirazione guidata per addormentarsi.</p>
-<a class="btn" href="https://apps.apple.com/app/id6769525005">Scarica sull'App Store</a>
-<div class="shots"><img src="shot-1.jpg" alt="Schermata 1 di Ninna"><img src="shot-2.jpg" alt="Schermata 2 di Ninna"><img src="shot-3.jpg" alt="Schermata 3 di Ninna"></div>
-<h2 id="assistenza">Assistenza</h2>
-<p>Hai un problema o una domanda? Scrivi a <a href="mailto:roberto.chiarelladev@gmail.com">roberto.chiarelladev@gmail.com</a> indicando il modello di telefono e la versione dell'app.</p>
+<header class="top wrap">
+  <a class="brand" href="./"><img src="icon.png" width="40" height="40" alt="">Ninna</a>
+  <button type="button" onclick="switchLanguage()"><span lang="en">Italiano</span><span lang="it">English</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <img class="sloth" src="img/sloth.webp" width="900" height="600" alt="">
+      <h1><span lang="en">Let the night do the rest.</span><span lang="it">Lascia che la notte faccia il resto.</span></h1>
+      <p><span lang="en">A crackling fire, the sound of rain, a calm voice to breathe with. Ninna is on iPhone and iPad.</span><span lang="it">Un fuoco che scoppietta, il rumore della pioggia, una voce calma con cui respirare. Ninna è su iPhone e iPad.</span></p>
+      <a class="btn" href="https://apps.apple.com/app/id6769525005"><span lang="en">Download on the App Store</span><span lang="it">Scarica sull&#39;App Store</span></a>
+    </div>
+  </section>
+  <section class="feature fire">
+    <div class="wrap duo">
+      <div><h2><span lang="en">Light the fire.</span><span lang="it">Accendi il camino.</span></h2><p><span lang="en">Listen to it crackle while snow falls outside. Toss in a log and the flames rise. Toss in a pine cone and see what happens.</span><span lang="it">Ascoltalo scoppiettare mentre fuori nevica. Lancia un ciocco e le fiamme si alzano. Lancia una pigna e guarda che succede.</span></p></div>
+      <div class="shot"><img class="phone" lang="en" src="img/app-1-en.jpg" width="656" height="1393" loading="lazy" alt="The Christmas cabin fireplace in Ninna"><img class="phone" lang="it" src="img/app-1-it.jpg" width="656" height="1393" loading="lazy" alt="Il camino della baita di Natale in Ninna"></div>
+    </div>
+  </section>
+  <section class="rooms" aria-labelledby="rooms-title">
+    <div class="wrap"><h2 id="rooms-title"><span lang="en">Where do you want to fall asleep?</span><span lang="it">Dove vuoi addormentarti?</span></h2>
+    <p><span lang="en">The cabin, the campfire and the farmhouse are free.</span><span lang="it">Baita, falò e casale sono gratis.</span></p></div>
+    <ul class="strip" tabindex="0" aria-labelledby="rooms-title">
+      <li><img src="img/room-baita.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Christmas cabin</span><span lang="it">Baita di Natale</span></span></li>
+      <li><img src="img/room-falo.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Campfire under the stars</span><span lang="it">Falò sotto le stelle</span></span></li>
+      <li><img src="img/room-casale.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Old farmhouse</span><span lang="it">Vecchio casale</span></span></li>
+      <li><img src="img/room-giappone.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Japanese house</span><span lang="it">Casa giapponese</span></span></li>
+      <li><img src="img/room-castello.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Castle</span><span lang="it">Castello</span></span></li>
+      <li><img src="img/room-spiaggia.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Beach</span><span lang="it">Spiaggia</span></span></li>
+      <li><img src="img/room-biblioteca.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Library</span><span lang="it">Biblioteca</span></span></li>
+      <li><img src="img/room-terrazza.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Terrace</span><span lang="it">Terrazza</span></span></li>
+      <li><img src="img/room-chalet.jpg" width="571" height="1000" loading="lazy" alt=""><span class="cap"><span lang="en">Chalet</span><span lang="it">Chalet</span></span></li>
+    </ul>
+  </section>
+  <section class="feature moon flip">
+    <div class="wrap duo">
+      <div><h2><span lang="en">Breathe with the moon.</span><span lang="it">Respira con la luna.</span></h2><p><span lang="en">A calm voice tells you when to breathe in, hold and let go, so you can follow with your eyes closed. With 4-7-8, box breathing and other rhythms.</span><span lang="it">Una voce calma ti dice quando inspirare, tenere e lasciare andare l&#39;aria: puoi seguirla a occhi chiusi. Con il 4-7-8, il respiro quadrato e altri ritmi.</span></p></div>
+      <div class="shot"><img class="phone" lang="en" src="img/app-2-en.jpg" width="656" height="1393" loading="lazy" alt="Guided breathing with the moon over the water"><img class="phone" lang="it" src="img/app-2-it.jpg" width="656" height="1393" loading="lazy" alt="Respirazione guidata con la luna sull&#39;acqua"></div>
+    </div>
+  </section>
+  <section class="sounds">
+    <div class="wrap"><h2><span lang="en">Your own mix of night.</span><span lang="it">La notte, mixata da te.</span></h2>
+    <p><span lang="en">Blend the sounds you like and set each volume. The timer turns them off when you are asleep.</span><span lang="it">Unisci i suoni che ti piacciono e regola ogni volume. Il timer li spegne quando dormi già.</span></p>
+    <ul class="grid">
+      <li style="background-image:url(img/sound-pioggia.jpg)"><span lang="en">Rain</span><span lang="it">Pioggia</span></li>
+      <li style="background-image:url(img/sound-temporale.jpg)"><span lang="en">Thunderstorm</span><span lang="it">Temporale</span></li>
+      <li style="background-image:url(img/sound-oceano.jpg)"><span lang="en">Ocean</span><span lang="it">Mare</span></li>
+      <li style="background-image:url(img/sound-foresta.jpg)"><span lang="en">Forest</span><span lang="it">Foresta</span></li>
+      <li style="background-image:url(img/sound-ventilatore.jpg)"><span lang="en">Fan</span><span lang="it">Ventilatore</span></li>
+      <li style="background-image:url(img/sound-battito.jpg)"><span lang="en">Heartbeat</span><span lang="it">Battito del cuore</span></li>
+      <li style="background-image:url(img/sound-bianco.jpg)"><span lang="en">White noise</span><span lang="it">Rumore bianco</span></li>
+      <li style="background-image:url(img/sound-rosa.jpg)"><span lang="en">Pink noise</span><span lang="it">Rumore rosa</span></li>
+      <li style="background-image:url(img/sound-marrone.jpg)"><span lang="en">Brown noise</span><span lang="it">Rumore marrone</span></li>
+    </ul></div>
+  </section>
+  <section class="feature sheep">
+    <div class="wrap duo">
+      <div><h2><span lang="en">Or count sheep. Really.</span><span lang="it">Oppure conta le pecore. Davvero.</span></h2><p><span lang="en">They hop the fence in the moonlight, one at a time, while you drift off.</span><span lang="it">Saltano la staccionata al chiaro di luna, una alla volta, mentre prendi sonno.</span></p></div>
+      <div class="shot"><img class="phone" lang="en" src="img/app-3-en.jpg" width="656" height="1393" loading="lazy" alt="Sheep in the meadow next to a fence"><img class="phone" lang="it" src="img/app-3-it.jpg" width="656" height="1393" loading="lazy" alt="Le pecore nel prato accanto alla staccionata"></div>
+    </div>
+  </section>
+  <section class="full">
+    <div class="wrap narrow">
+      <h2><span lang="en">Free, or complete forever.</span><span lang="it">Gratis, oppure completa per sempre.</span></h2>
+      <p><span lang="en">Ninna is free with ads. A single optional purchase removes them and opens every fireplace. No subscription.</span><span lang="it">Ninna è gratis con la pubblicità. Un solo acquisto, facoltativo, la toglie e apre tutti i camini. Nessun abbonamento.</span></p>
+      <a class="btn" href="https://apps.apple.com/app/id6769525005"><span lang="en">Download on the App Store</span><span lang="it">Scarica sull&#39;App Store</span></a>
+    </div>
+  </section>
+  <section class="help" id="assistenza">
+    <div class="wrap narrow">
+      <h2><span lang="en">Need a hand?</span><span lang="it">Serve una mano?</span></h2>
+      <p><span lang="en">Write to</span><span lang="it">Scrivi a</span> <a href="mailto:roberto.chiarelladev@gmail.com?subject=Ninna">roberto.chiarelladev@gmail.com</a><span lang="en"> with your phone model and app version.</span><span lang="it"> indicando il modello di telefono e la versione dell&#39;app.</span></p>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><span>Roberto Chiarella</span><span><a href="privacy.html">Privacy</a> · <a href="./#assistenza">Assistenza</a></span></div></footer>
+<footer class="wrap">
+  <span><span lang="en">Made for relaxation, not a substitute for medical advice.</span><span lang="it">Pensata per il relax, non sostituisce il parere di un medico.</span></span>
+  <span><a href="privacy.html">Privacy</a><a href="https://robchdev.github.io/portfolio/apps/"><span lang="en">Other apps</span><span lang="it">Altre app</span></a></span>
+</footer>
 </body>
 </html>
